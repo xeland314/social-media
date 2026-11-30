@@ -19,6 +19,7 @@
     "carousel": "node scripts/carousel.mjs",
     "plan": "node scripts/plan.mjs",
     "music": "node scripts/make-music.mjs",
+    "audio:loop": "node scripts/make-piano-loop.mjs",
     "trimestre": "node scripts/trimestre.mjs",
     "blender": "node scripts/blender.mjs"
   },

@@ -3,6 +3,10 @@
 **Por defecto los videos llevan solo efectos** (SFX sincronizados con el movimiento). La música se
 agrega al publicar, con el audio en tendencia de cada red; si el video ya trae música, choca con ella.
 
+**Excepción:** los videos 001–024 llevan `shared/audio/piano-retro.wav` (22 s, pista 20, volumen 0,22,
+fade-in 0,5, fade-out 2, id `audMusic`) por decisión del autor; el resto (025+) sigue solo con SFX.
+Para regenerar un bloque con esa pista: `node scripts/add-audio.mjs 005 21 "..." --music piano`.
+
 `npm run audio` sintetiza (sin dependencias, determinista) en `shared/audio/`:
 
 - SFX chiptune 8 bits (`scripts/make-audio.mjs`): `blip pop confirm error packet whoosh fork merge`.
