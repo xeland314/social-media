@@ -102,7 +102,7 @@ Puntos de control: **10 de enero** (revisar métricas de noviembre-diciembre y r
 | L05 | rm vs papelera | L | S | docs/videos.md | verde |
 | L06 | grep y sed | L | M | portafolio/ideas_posts.md | verde |
 | L07 | SSH: RSA vs Ed25519 | L | M | portafolio/ideas_posts.md | verde |
-| L08 | PXE: arrancar por la red | L | L | workspace/pxe-boot | amarillo |
+| L08 | PXE: arrancar por la red | L | L | workspace/work/infra/pxe/pxe-boot | amarillo |
 | L09 | systemd: estados de un servicio | L | S | portafolio/posts (systemd) | verde |
 | T04 | SMTP: la conversación en texto | T | M | notify-system | verde |
 | T06 | Monitoreo de impresoras con IPP + Uptime Kuma | T | M | printer-monitor | amarillo |
